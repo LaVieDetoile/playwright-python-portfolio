@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment files
+.env
+.env.*
+!.env.sample
+
+# Test artifacts generated at runtime
+test_results/screenshots/*
+test_results/videos/*
+test_results/traces/*
+test_results/*.html
+test_results/*.xml
+test-results/
+
+# Keep artifact directories in git
+!test_results/screenshots/.gitkeep
+!test_results/videos/.gitkeep
+!test_results/traces/.gitkeep
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
