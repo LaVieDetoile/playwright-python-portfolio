@@ -1,5 +1,7 @@
 # Playwright Python Portfolio
 
+[![Playwright Tests](https://github.com/LaVieDetoile/playwright-python-portfolio/actions/workflows/playwright-tests.yml/badge.svg)](https://github.com/LaVieDetoile/playwright-python-portfolio/actions/workflows/playwright-tests.yml)
+
 A polished public portfolio project that demonstrates a Senior QA Automation Engineer-style web automation framework using Playwright, Pytest, Python, Poetry, Page Object Model, reusable validators, and GitHub Actions CI.
 
 ## Purpose
@@ -112,7 +114,7 @@ The GitHub Actions workflow runs on pushes, pull requests, and manual dispatch. 
 - Successful checkout
 - Full end-to-end purchase flow
 
-## Portfolio and Interview Talking Points
+## Framework Practices
 
 - Page Object Model keeps UI interactions reusable and reduces duplication.
 - Fixtures create isolated browser contexts for independent tests.
