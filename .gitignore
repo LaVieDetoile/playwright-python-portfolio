@@ -34,3 +34,13 @@ test-results/
 .DS_Store
 .idea/
 .vscode/
+!.env.example
+node_modules/
+playwright-report/
+allure-results/
+allure-report/
+coverage/
+screenshots/
+videos/
+traces/
+*.log
